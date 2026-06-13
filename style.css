@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+h1, h2 {
+  color: #ffffff;
+}
+
+.urgency-bar {
+  background: red;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+}
+
+nav {
+  background: #111827;
+  padding: 15px;
+}
